@@ -25,7 +25,7 @@ python -m pip install -r requirements.txt
 python main.py
 ```
 
-Sous Windows PowerShell, active l’environnement avec `.venv\\Scripts\\Activate.ps1`, puis lance `python main.py`.
+Sous Windows PowerShell, active l’environnement avec `..\\.venv\\Scripts\\Activate.ps1`, puis lance `python main.py`.
 
 Choisis **1** pour enregistrer un identifiant, **2** pour le retrouver et **3** pour quitter. La recherche du service ne distingue pas les majuscules des minuscules.
 
